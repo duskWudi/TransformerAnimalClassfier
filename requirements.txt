@@ -1,0 +1,17 @@
+# Animal Identifier App - Dependencies
+# Python 3.9+ recommended
+
+# Web framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# ML - PyTorch (install separately if needed: pip install torch torchvision)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Optional: for progress bar during training
+tqdm>=4.66.0
